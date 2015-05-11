@@ -9,6 +9,8 @@ Nama :
 
 3.	Dwiky fauzi Himawan				201410370311158
 
+
+
 1. Class super
 •	Berisi encapsulasi ;
 •	Berisi setget;
